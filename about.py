@@ -1,1 +1,1 @@
-print("This is my Git practice repo")
+print("3 minute challenge")
