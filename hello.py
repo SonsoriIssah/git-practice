@@ -1,2 +1,2 @@
-print("Next Leeson, Viewing changes")
+print("Hello from master")
 print('Learn how to branch')
