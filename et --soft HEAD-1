@@ -1,0 +1,66 @@
+[33mcommit 492016e07d13525cef86fa3f91a3c142e11e7e7a[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Tue Apr 28 13:28:35 2026 +0000
+
+    asdfgh
+
+[33mcommit dc7f401750faaa24a773158cfeaee9f6b6d374d9[m
+Merge: d7ba0c5 1cfbe3d
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Tue Apr 28 13:17:33 2026 +0000
+
+    Fix merging issues
+
+[33mcommit 1cfbe3d75a62652193dfc1477c050ccd0e32dabf[m[33m ([m[1;32mconflict-test[m[33m)[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Tue Apr 28 13:10:47 2026 +0000
+
+    add a message from this test
+
+[33mcommit d7ba0c58bcc3381b3d13668e37c7f8da89394cbe[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Tue Apr 28 13:09:44 2026 +0000
+
+    Add a message from master
+
+[33mcommit ad06859dd737b75cd9176e9031c5f5ad335dc080[m[33m ([m[1;32mfeature-about[m[33m)[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Tue Apr 28 12:58:02 2026 +0000
+
+    Add a practice message
+
+[33mcommit ff6a44af42467692d6677694753f859465fc09b8[m[33m ([m[1;32mfeature-greeting[m[33m)[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Tue Apr 28 11:36:27 2026 +0000
+
+    Add a learn branching message
+
+[33mcommit b909ef605892bbfc4d95377ee61527dcc788426c[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Tue Apr 28 11:31:58 2026 +0000
+
+    Add a branch learning message
+
+[33mcommit b3aec0c7e16f7ea2f98d05314c831fc61e6f54a1[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Mon Apr 27 21:47:09 2026 +0000
+
+    add a challenge message
+
+[33mcommit f643c8318ea34b9ebdf285280d309529cdfcb305[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Mon Apr 27 21:37:48 2026 +0000
+
+    Move to next lesson
+
+[33mcommit d73e7838ba0b6679b222fb25644808cde0b6301d[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Mon Apr 27 18:46:32 2026 +0000
+
+    Added an about message
+
+[33mcommit 4c64e6fa3ff4349808c30faa482df2ef565025f1[m
+Author: SonsoriIssah <issonsori@gmail.com>
+Date:   Mon Apr 27 18:39:45 2026 +0000
+
+    Add hello.py with print statement
